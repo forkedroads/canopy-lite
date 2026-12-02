@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { background: #070B14; color: #E6EAF2; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+.mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+mark { background: rgba(139,156,249,0.35); color: #E6EAF2; padding: 0 2px; border-radius: 3px; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #1E2D55; border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+.md-body h1 { font-size: 1.6rem; font-weight: 700; margin: 1rem 0 0.6rem; }
+.md-body h2 { font-size: 1.3rem; font-weight: 700; margin: 1rem 0 0.5rem; }
+.md-body h3 { font-size: 1.1rem; font-weight: 600; margin: 0.9rem 0 0.4rem; }
+.md-body p { line-height: 1.65; margin: 0.5rem 0; color: #C9D2E6; }
+.md-body ul { list-style: disc; margin-left: 1.4rem; line-height: 1.6; color: #C9D2E6; }
+.md-body ol { list-style: decimal; margin-left: 1.4rem; line-height: 1.6; color: #C9D2E6; }
+.md-body a { color: #AAB6FF; text-decoration: underline; }
+.md-body code { font-family: "JetBrains Mono", monospace; background: #0F1930; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+.md-body pre { background: #0F1930; padding: 12px; border-radius: 8px; overflow: auto; margin: 8px 0; }
+.md-body pre code { background: transparent; padding: 0; }
+.md-body blockquote { border-left: 3px solid #2A3F73; padding-left: 12px; color: #9AA6C4; margin: 8px 0; }
