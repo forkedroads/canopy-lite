@@ -4,6 +4,12 @@ Canopy turns a messy folder of notes into a folder tree you can actually browse.
 
 Start for free: mock mode runs the whole app with no API key and no cost. A top-bar toggle switches to live Ember when a key is provided.
 
+## Architecture
+
+![Architecture](docs/assets/architecture.png)
+
+![Information flow](docs/assets/information-flow.gif)
+
 ## Why Canopy?
 
 - **One tree for everything.** Markdown notes, CSV link lists, PDFs and images land in the same browsable hierarchy — a Kafka paper, a Kafka note and a Kafka whiteboard photo can sit in the same folder.
